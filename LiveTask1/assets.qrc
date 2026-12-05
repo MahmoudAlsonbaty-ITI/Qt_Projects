@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>iconsFont.ttf</file>
+        <file>map.png</file>
+    </qresource>
+</RCC>

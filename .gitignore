@@ -1,0 +1,105 @@
+# =============================================================================
+# Qt multi-project repo — ignore rules
+# Patterns WITHOUT a leading "/" apply at any depth, so they cover every
+# project folder (Task1_..., Task2_..., ...) automatically.
+# =============================================================================
+
+# ---- Build output (Qt Creator puts it in <project>/build/<Kit_Name>/) --------
+build/
+build-*/
+Build/
+out/
+cmake-build-*/
+
+# ---- Qt Creator per-user / per-machine files ---------------------------------
+.qtcreator/
+.qtc_clangd/
+*.pro.user*
+*.qbs.user*
+CMakeLists.txt.user*
+CMakeUserPresets.json
+*.autosave
+
+# ---- CMake artifacts (in case of an in-source build) ------------------------
+CMakeCache.txt
+CMakeCache.txt.prev
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+*_autogen/
+.rcc/
+.qt/
+.cmake/
+
+# ---- qmake / moc / uic / rcc generated files ---------------------------------
+Makefile*
+*.prl
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*_pch.h.cpp
+*_resource.rc
+*.moc
+.moc/
+.obj/
+.pch/
+.uic/
+.qmake.cache
+.qmake.stash
+.qmlls.ini
+*.qmlc
+*.jsc
+*.qm
+
+# ---- Compiled binaries & libraries (Windows / macOS / Linux) ----------------
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.app/
+*.dSYM/
+*.pdb
+*.ilk
+*.idb
+*.exp
+*.debug
+*.core
+*.res
+
+# ---- Editors / IDEs ----------------------------------------------------------
+# VS Code: keep shared settings, ignore personal/cache stuff
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.cache/
+.idea/
+*.swp
+.*.swp
+*~
+.#*
+*.orig
+*.rej
+tags
+
+# Visual Studio
+.vs/
+*.sln
+*.suo
+*.vcxproj*
+*.sdf
+*.opensdf
+*.ncb
+
+# ---- OS junk -----------------------------------------------------------------
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.directory
